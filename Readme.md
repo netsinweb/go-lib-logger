@@ -13,10 +13,10 @@
 go get github.com/netsinweb/go-lib-logger@v1.0.0
 ~~~
 
-## COnfig
+## Config
 
-- Path string `json:"Path"` ex) ./log
--	File string `json:"File"` ex) application.log
+- Path string `json:"Path"` ex) "./log"
+-	File string `json:"File"` ex) "application.log"
 
 ## Example
 
